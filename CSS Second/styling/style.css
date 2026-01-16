@@ -1,0 +1,718 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+
+   margin:0;
+    font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+@keyframes myAnimate{
+    from{
+        color: navy;
+    }
+    to{
+        color:brown;
+    }
+}
+@keyframes myAnimate2{
+    from{
+        border-color:navy ;
+    }
+    to{
+        border-color:white;
+    }
+}
+
+#container{
+    height:auto;
+    /* background-color: blueviolet; */
+}
+#header{
+    height:70px;
+    width: 100%;
+    background-color:lightskyblue; 
+    padding:10px; 
+   margin: auto;
+   top:0;
+   position:fixed;
+   z-index: 0;
+  
+
+}
+#imgStyle{
+    height:120px;
+    width:140px;
+    margin-top: -11px;
+    margin-left:15px;
+}
+#heading{
+    margin-top:-95px;
+    margin-left:150px;
+    font-weight: bold;
+    color:navy;
+    animation-name: myAnimate;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+#address{
+    float: right;
+    height:90px;
+    width:25%;
+    margin-top:-56px;
+    font-size: 13px;
+    margin-left: 15px;
+    margin-left:40px;
+    /* background-color: blue; */
+    text-align:center;
+
+}
+#text{
+    color:navy;
+    margin-left:10px;
+    margin-top:40px;
+    font-weight: bold;
+}
+#left{
+    height:360px;
+    width:30%;
+    /* background-color: brown; */
+    float:left;
+    position:fixed;
+    margin-left:35.5px;
+    color: black;
+    /* border-style:solid; */
+    margin-top:80px;
+}
+#left ul{
+    list-style: none;
+
+    margin:10px;
+}
+.nav{
+           height:20px;
+    width:50%;
+    background-color:lightskyblue;
+    border-radius:5px;
+    margin:16.5px;
+    margin-left:-15px;
+    color:black;
+    padding:10px;
+    text-align: center;
+    border-style: solid;
+    animation-name: myAnimate;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+#left ul li a{
+    text-decoration: none;
+    color: navy;
+}
+ #left ul li a:hover{
+    color:black
+ } 
+#left ul li ul{
+    width:140px;
+    display: none;
+
+}
+#left ul li:hover ul{
+    display:block;
+    margin-left:130px;
+    margin-top:-30px;
+    background-color:lightblue;
+    text-align: left;
+    line-height: 40px;
+    width: 120px;
+}
+#left ul li:hover ul li a{
+    color:navy;
+    
+}
+#humber{
+    height:30px;
+    display: none;
+}
+  #hum{
+    display:none;
+}
+
+#nav ul li ul li{
+    margin-left:-35px;
+    line-height:0;
+}
+ #right{
+    height:457px;
+    width: 70%;
+    /* background-color: aqua; */
+    float:right;
+    margin-left:100px;
+    margin-right: 50px;
+    margin-top:90px;
+}
+#history{
+    height: auto;
+    width:90%;
+    padding:10px;
+    text-align: justify;
+    font-size:medium;
+    color:navy;
+}
+#rightheading{
+    color:navy;
+    background-color:lightskyblue;
+    animation-name: myAnimate1;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    text-align:center;
+}
+@keyframes myAnimate1{
+    from{
+        /* background-color: lightskyblue; */
+        color:navy;
+    }
+    to{
+        /* background-color: white; */
+        color:brown;
+    }
+}
+
+@keyframes myAnimate4{
+    from{
+        border-color:navy;
+    }
+    to{
+        border-color:navy;
+    }
+}
+@keyframes myAnimate4{
+    0%{
+        top:0;
+        left:0;
+    }
+    25%{
+        top:0;
+        left:670px;
+    }
+    50%{
+        top:400px;
+        left:670px;
+    }
+    75%{
+        top:400;
+        left:0;
+
+    }
+}
+@keyframes Myanimates{
+    from{
+        color:lightskyblue;
+    }
+    to{
+        color:navy;
+    }
+}
+
+#owner{
+    height:405px;
+    width:100%;
+    padding: 4px;
+    /* background-color:red; */
+}
+#oleft{
+     height:270px;
+     width:270px;
+     border-radius: 50%;
+     float:left;
+     padding: 2px;
+     margin-top: 20px;
+}
+#oright{
+    height:280px;
+    width:390px;
+    background-color: lightskyblue;
+    float:left;
+    padding: 10px;
+    margin-top: 10px;
+    color: navy;
+    text-align: justify;
+}
+#enquiry{
+    height: auto;
+    width:98%;
+    background-color: lightskyblue;
+    padding: 10px;
+    color:navy;
+     margin-top:-10px;
+     line-height:30px;
+}
+ ::placeholder{
+    /* background-color: navy; */
+    color:lightskyblue;
+}
+::placeholder:hover{
+    color:navy;
+}
+ input[type="text"],input[type="email"],input[type="tel"]{
+    background-color: navy;
+}
+ input[type="text"]:hover,input[type="email"]:hover,input[type="tel"]:hover{
+    background-color: white;
+    color:navy;
+}
+
+button{
+    background-color: brown;
+    
+}
+#bstyle{
+    margin-left:110px;
+}
+#enquiryh{
+    margin:auto;
+    background-color:brown;
+    color:lightskyblue;
+    text-align:center;
+}
+#why{
+    height:450px;
+    width:98%;
+    background-color: lightskyblue;
+    padding: 10px;
+    margin:10px;
+}
+#whyus{
+    height:180px;
+    width:180px;
+    /* border-radius: 50%; */
+    background-color: brown;
+    float:left;
+    margin:20px;
+    text-align:center;
+    
+
+}
+.content{
+    color:lightskyblue;
+    margin-top:60px;
+    animation-name: Myanimates;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+#aboutus{
+    height: auto;
+    width:98%;
+    background-color: lightskyblue;
+    margin-left:20px;
+}
+#abtl{
+    float:left;
+    background-color:white;
+    height:400px;
+    width:40%;
+    border-style:solid;
+    border-color:navy;
+
+}
+#abtl h1{
+    color:brown;
+    margin-top:184px;
+    text-align: center;
+}
+#abtr{
+    height:380px;
+    width:54%;
+    padding:10px;
+    border-style:solid;
+    border-color:brown;
+    float:right;
+    color:navy;
+    background-color: lightskyblue;
+}
+#footer{
+    height:90px;
+    width:100%;
+    font-weight:bolder;
+    text-align:center;
+    padding:30px;
+}
+/* ********RESPONSIVE DESIGN ************ */
+@media screen and (max-width:400px){
+   
+@keyframes myAnimate{
+    from{
+        color: navy;
+    }
+    to{
+        color:brown;
+    }
+}
+@keyframes myAnimate2{
+    from{
+        border-color:navy ;
+    }
+    to{
+        border-color:white;
+    }
+}
+
+#container{
+    height:auto;
+    /* background-color: blueviolet; */
+}
+#header{
+    height:70px;
+    width: 90%;
+    background-color:lightskyblue; 
+    padding:10px; 
+   margin: auto;
+   top:0;
+   position:sticky;
+   z-index: 0;
+  
+
+}
+#imgStyle{
+    height:120px;
+    width:140px;
+    margin-top: -21px;
+    margin-left:15px;
+}
+#heading{
+    margin-top:-110px;
+    margin-left:150px;
+    font-weight: bold;
+    color:navy;
+    animation-name: myAnimate;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+#address{
+    float: right;
+    height:90px;
+    width:25%;
+    margin-top:-56px;
+    font-size: 13px;
+    margin-left: 15px;
+    margin-left:40px;
+    /* background-color: blue; */
+    text-align:center;
+    display:none;
+
+}
+#text{
+    color:navy;
+    margin-left:10px;
+    margin-top:40px;
+    font-weight: bold;
+}
+#left{
+    background-color: lightskyblue;
+   height:auto;
+    width:94%;
+    margin: auto; 
+    padding:4px;
+    top:55px;
+    position: sticky;
+    z-index: 0;
+    border-radius:10px;
+    margin-top:10px;
+    margin-left:8px;
+}
+#left ul{
+    list-style: none;
+
+    margin:10px;
+}
+
+    #humber{
+    display:block;
+    margin-left:300px;
+}
+
+#hum:checked ~ul{
+    display: block;
+}
+#left ul li{
+    display: inline;
+    padding:20px;
+    margin-left:3px;
+    
+}
+#left ul{
+    list-style: none;
+    padding-top:11px;
+    display: none;
+}
+.nav{
+           height:20px;
+    width:50%;
+    background-color:lightskyblue;
+    border-radius:5px;
+    margin:16.5px;
+    margin-left:15px;
+    color:black;
+    padding:10px;
+    text-align: center;
+    border-style: solid;
+    animation-name: myAnimate;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+#hum:checked ~ul{
+    display: block;
+}
+#left ul li{
+    marker:none;
+    list-style-type: none;
+    display: block;
+    margin-left: 34px;
+    margin-top:-10px;
+   
+}
+#left ul li ul{
+    display: none;
+}
+#left ul li a{
+    text-decoration: none;
+    color: navy;
+}
+ #left ul li a:hover{
+    color:black
+ } 
+#left ul li ul{
+    width:140px;
+    display: none;
+
+}
+#left ul li:hover ul{
+    display:block;
+    margin-left:180px;
+    margin-top:-50px;
+    background-color:lightskyblue;
+    text-align: left;
+    line-height: 5px;
+    width: 50px;
+    font-size:8px;
+    font-weight: bolder;
+}
+#left ul li:hover ul li a{
+    color:navy;
+    
+}
+
+
+#left ul li ul li{
+    margin-left:-35px;
+    line-height:0;
+}
+ #right{
+    height:auto;
+    width: 70%;
+    /* background-color: aqua; */
+    /* float:right; */
+    margin-left:100px;
+    margin-right: 50px;
+    margin-top:10px;
+  
+}
+#history{
+    height: auto;
+    width:90%;
+    padding:10px;
+    text-align: justify;
+    font-size:medium;
+    color:navy;
+}
+#rightheading{
+    color:navy;
+    background-color:lightskyblue;
+    animation-name: myAnimate1;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    text-align:center;
+}
+@keyframes myAnimate1{
+    from{
+        /* background-color: lightskyblue; */
+        color:navy;
+    }
+    to{
+        /* background-color: white; */
+        color:brown;
+    }
+}
+
+@keyframes myAnimate4{
+    from{
+        border-color:navy;
+    }
+    to{
+        border-color:navy;
+    }
+}
+@keyframes myAnimate4{
+    0%{
+        top:0;
+        left:0;
+    }
+    25%{
+        top:0;
+        left:670px;
+    }
+    50%{
+        top:400px;
+        left:670px;
+    }
+    75%{
+        top:400;
+        left:0;
+
+    }
+}
+@keyframes Myanimates{
+    from{
+        color:lightskyblue;
+    }
+    to{
+        color:navy;
+    }
+}
+
+#owner{
+    height:405px;
+    width:98%;
+    padding: 4px;
+    /* background-color:red; */
+}
+#oleft{
+     height:270px;
+     width:270px;
+     border-radius: 50%;
+     /* float:left; */
+     padding: 2px;
+     margin-top: 20px;
+     margin-left:-6px;
+}
+#oright{
+    height:auto;
+    width:90%;
+    background-color: lightskyblue;
+    /* float:left; */
+    padding: 10px;
+    margin-top: 10px;
+    color: navy;
+    text-align: justify;
+}
+#enquiry{
+    height: auto;
+    width:110%;
+    background-color: lightskyblue;
+    padding: 10px;
+    color:navy;
+     margin-top:150px;
+     margin-left:-33px;
+     line-height:30px;
+}
+ ::placeholder{
+    /* background-color: navy; */
+    color:lightskyblue;
+}
+::placeholder:hover{
+    color:navy;
+}
+ input[type="text"],input[type="email"],input[type="tel"]{
+    background-color: navy;
+}
+ input[type="text"]:hover,input[type="email"]:hover,input[type="tel"]:hover{
+    background-color: white;
+    color:navy;
+}
+
+button{
+    background-color: brown;
+    
+}
+#bstyle{
+    margin-left:90px;
+}
+#enquiryh{
+    /* margin:auto; */
+    background-color:brown;
+    color:lightskyblue;
+    text-align:center;
+    margin-top:-20px;
+}
+#why{
+    height:1320px;
+    width:98%;
+    background-color: lightskyblue;
+    padding: 10px;
+    margin:10px;
+    margin-left:-17px;
+}
+#whyus{
+    height:180px;
+    width:180px;
+    /* border-radius: 50%; */
+    background-color: brown;
+    float:left;
+    margin:20px;
+    text-align:center;
+    margin-left:40px;
+
+}
+.content{
+    color:lightskyblue;
+    margin-top:60px;
+    animation-name: Myanimates;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+#aboutus{
+    height: auto;
+    width:98%;
+    background-color: lightskyblue;
+    margin-left:20px;
+}
+#abtl{
+    /* float:left; */
+    background-color:lightskyblue;
+    height:70px;
+    width:98%;
+    /* border-style:solid;
+    border-color:navy; */
+    margin-left:-26px;
+
+}
+#abtl h1{
+    color:brown;
+    margin-top:10px;
+    text-align: center;
+}
+#abtr{
+    height:480px;
+    width:110%;
+    padding:10px;
+    border-style:solid;
+    border-color:brown;
+    /* float:right; */
+    color:navy;
+    background-color: lightskyblue;
+       /* margin-left:-106px; */
+     margin-top:10px;
+    }
+#footer{
+    height:60px;
+    width:105%;
+    font-weight:bolder;
+    text-align:center;
+    padding:10px;
+    margin-left:-25px;
+}
+}
